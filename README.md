@@ -2,7 +2,7 @@
   <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExcWEydGxjNjl2eTdwOWY3czZ1b2VsMjh3Z2RoamtlYmZ6ZnZmOXYybCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/smGCEo5zsAXtK4bqAT/giphy.gif" />
 </div>
 <h1 align="center">Hi 👋, I'm Federico Casadei</h1>
-<h3 align="center">Frontend Engineer (aka colours engineer) 💻, astrophotography 🔭, Kung Fu passionate (Pak Hok Pai yat gar) 🐉, intense dungeon mastering 🧝🏻.</h3>
+<h3 align="center">Frontend Engineer (aka colours engineer) 💻, astrophotography 🔭, 日本語学生, intense dungeon mastering 🧝🏻.</h3>
 
 - 🔭 I’m currently working on a DnD master helper software [Dnd Master Helper](https://github.com/fcport/dnd-master-qa)
 
