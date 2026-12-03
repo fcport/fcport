@@ -1,30 +1,17 @@
-<div id="header" align="center">
-  <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExcWEydGxjNjl2eTdwOWY3czZ1b2VsMjh3Z2RoamtlYmZ6ZnZmOXYybCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/smGCEo5zsAXtK4bqAT/giphy.gif" />
+<div align="center">
+<img src="./assets/header.svg" alt="Federico Casadei, frontend engineer" width="100%" align="top">
+<a href="https://federicocasadei.dev"><img src="./assets/btn-site.svg" alt="Website" width="25%" align="top"></a><a href="mailto:contact@federicocasadei.dev"><img src="./assets/btn-mail.svg" alt="Email" width="25%" align="top"></a><a href="https://medium.com/@federico.casadei.value"><img src="./assets/btn-medium.svg" alt="Medium" width="25%" align="top"></a><a href="https://github.com/fcport?tab=repositories"><img src="./assets/btn-repos.svg" alt="All repositories" width="25%" align="top"></a>
+<img src="./assets/stats.svg" alt="Omni: 1,000+ downloads, 400+ monthly users. Tsundoku Zero: 19 lessons, 372 exercises" width="100%" align="top">
+<img src="./assets/sec-omni.svg" alt="Omni, an app for people who live in San Marino" width="100%" align="top">
+<a href="https://omnism.it"><img src="./assets/omni-showcase.svg" alt="Omni, free app for San Marino, iPhone and Android" width="100%" align="top"></a>
+<a href="https://omnism.it"><img src="./assets/btn-omni-site.svg" alt="omnism.it" width="100%" align="top"></a>
+<img src="./assets/sec-tz.svg" alt="Tsundoku Zero, a web app to practise Japanese grammar" width="100%" align="top">
+<a href="https://tsundokuzero.federicocasadei.dev"><img src="./assets/tz-showcase.svg" alt="Tsundoku Zero dashboard" width="100%" align="top"></a>
+<img src="./assets/tz-srs.svg" alt="Tsundoku Zero review schedule: an exercise comes back after 0, 1, 3, 7, 16 or 35 days depending on its level" width="100%" align="top">
+<a href="https://tsundokuzero.federicocasadei.dev"><img src="./assets/btn-tz-live.svg" alt="Try Tsundoku Zero" width="50%" align="top"></a><a href="https://github.com/fcport/tsundoku-zero"><img src="./assets/btn-tz-repo.svg" alt="Tsundoku Zero source code" width="50%" align="top"></a>
+<img src="./assets/sec-other.svg" alt="Other projects" width="100%" align="top">
+<a href="https://github.com/fcport/astrochills-gd-3d"><img src="./assets/card-astrochills.svg" alt="astrochills-gd-3d: 3D game in Godot, still in progress" width="50%" align="top"></a><a href="https://github.com/fcport/MioAssistente"><img src="./assets/card-mioassistente.svg" alt="MioAssistente: Android app that asks the Hermes agent on my PC and reads the reply" width="50%" align="top"></a>
+<a href="https://github.com/fcport/sofle-dongle-guide"><img src="./assets/card-sofle.svg" alt="sofle-dongle-guide: firmware and pairing steps for the ZitaoTech Sofle with the TFT dongle" width="50%" align="top"></a><a href="https://hands-gestures-control.netlify.app/"><img src="./assets/card-gesture.svg" alt="gesture-control: a page you navigate with hand gestures using the webcam" width="50%" align="top"></a>
+<a href="https://github.com/fcport/dnd-master-qa"><img src="./assets/card-dnd.svg" alt="dnd-master-qa: a tool to help run D&amp;D sessions" width="50%" align="top"></a><img src="./assets/card-stack.svg" alt="Stack: Angular, TypeScript, HTML/CSS, Flutter, Dart, Supabase, Node, NestJS" width="50%" align="top">
+<img src="./assets/footer.svg" alt="Contact: contact@federicocasadei.dev" width="100%" align="top">
 </div>
-<h1 align="center">Hi 👋, I'm Federico Casadei</h1>
-<h3 align="center">Frontend Engineer (aka colours engineer) 💻, astrophotography 🔭, 日本語学生, intense dungeon mastering 🧝🏻.</h3>
-
-- 🔭 I’m currently working on a DnD master helper software [Dnd Master Helper](https://github.com/fcport/dnd-master-qa)
-
-- 🔭 I have realized a "hands gesture-navigable" website! [Hands Gesture-navigable website](https://hands-gestures-control.netlify.app/)
-
-- 👨‍💻 All of my projects are available at [https://github.com/fcport](https://github.com/fcport)
-
-- 📝 I Irregularly write articles on [https://medium.com/@federico.casadei.value](https://medium.com/@federico.casadei.value)
-
-- I'm a curious human by nature, so I have experimented a bit with all the principal FE frameworks **react (I know, I know, it's a library), vue, Angular, Flutter. Eventually I realized how much I love Angular and pushed on with that framework!**
-
-- 📫 How to reach me **contact@federicocasadei.dev**
-
-- 📄 Know about my experiences [www.federicocasadei.dev](www.federicocasadei.dev)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
-
----
-
-

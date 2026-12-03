@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="100" viewBox="0 0 500 100" role="img" aria-label="SOURCE CODE &#8599;">
+<title>SOURCE CODE &#8599;</title>
+<defs>
+<pattern id="g" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50 0H0V50" fill="none" stroke="#131c33" stroke-width="1"/></pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f5c451"/></marker>
+</defs>
+<rect width="500" height="100" fill="#0a1020"/><rect width="500" height="100" fill="url(#g)"/><line x1='470' y1='0' x2='470' y2='100' stroke='#f5c451' stroke-width='2' opacity='.75'/><line x1='462' y1='0' x2='462' y2='100' stroke='#24314f' stroke-width='1'/><rect x="140" y="28" width="220" height="44" rx="22" fill="#0f1830" stroke="#f5c451" stroke-width="1.5"/>
+<text x="250" y="55" font-family="Consolas, Menlo, Courier New, monospace" font-size="14" font-weight="700" fill="#f5c451" text-anchor="middle" letter-spacing="2">SOURCE CODE &#8599;</text>
+</svg>
