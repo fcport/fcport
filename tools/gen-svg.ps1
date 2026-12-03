@@ -83,9 +83,9 @@ function Button($name, $label, $w, $left, $right) {
 }
 Button 'btn-site.svg'   'WEBSITE' 250 $true  $false
 Button 'btn-mail.svg'   'EMAIL'   250 $false $false
-Button 'btn-medium.svg' 'MEDIUM'  250 $false $false
+Button 'btn-omni.svg' 'OMNI.SM'  250 $false $false
 Button 'btn-repos.svg'  'ALL REPOS' 250 $false $true
-Button 'btn-omni-site.svg' 'OMNISM.IT &#8599;' 1000 $true $true
+Button 'btn-omni-site.svg' 'OMNI.SM &#8599;' 1000 $true $true
 Button 'btn-tz-live.svg' 'TRY IT LIVE &#8599;' 500 $true $false
 Button 'btn-tz-repo.svg' 'SOURCE CODE &#8599;' 500 $false $true
 
