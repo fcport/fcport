@@ -65,9 +65,9 @@ $(Rails 1000 $h $true $true)
 <text x="948" y="388" font-family="$MONO" font-size="10.5" fill="#ffffff" opacity=".75" text-anchor="end">Elephant&#8217;s Trunk (IC 1396) $D photo: Gentile Claudio, CC0, via Wikimedia Commons</text><text x="70" y="120" font-family="$MONO" font-size="14" fill="$GOLD" letter-spacing="3">@FCPORT</text>
 <text x="68" y="190" font-family="$SANS" font-size="58" font-weight="800" fill="$TXT" letter-spacing="2">FEDERICO CASADEI</text>
 <text x="70" y="235" font-family="$SANS" font-size="20" fill="$TXT">Frontend engineer (aka colours engineer).</text>
-<text x="70" y="262" font-family="$SANS" font-size="20" fill="$TXT">Mostly Angular. Lately also Flutter apps on Supabase.</text>
+<text x="70" y="262" font-family="$SANS" font-size="20" fill="$TXT">Angular, React, sometimes Vue. Flutter. AI agents.</text>
 <line x1="70" y1="295" x2="110" y2="295" stroke="$GOLD" stroke-width="2"/>
-<text x="70" y="325" font-family="$MONO" font-size="14" fill="$MUTED" letter-spacing="1">ANGULAR $D TYPESCRIPT $D FLUTTER $D SUPABASE</text>
+<text x="70" y="325" font-family="$MONO" font-size="14" fill="$MUTED" letter-spacing="1">ANGULAR $D REACT $D VUE $D FLUTTER $D AI AGENT ENGINEER</text>
 <text x="70" y="350" font-family="$MONO" font-size="14" fill="$MUTED" letter-spacing="1">also: astrophotography, &#26085;&#26412;&#35486;, D&amp;D master</text>
 </svg>
 "@)
@@ -176,7 +176,7 @@ Card 'card-mioassistente.svg' 'R' 'ANDROID APP' 'MioAssistente' 'Say &#8220;Ehi 
 Card 'card-sofle.svg' 'L' 'GUIDE' 'sofle-dongle-guide' 'Firmware and pairing steps for the ZitaoTech' 'Sofle with the TFT dongle.' 'ZMK' 'sofle-dongle-guide: firmware and pairing steps for the ZitaoTech Sofle with the TFT dongle'
 Card 'card-gesture.svg' 'R' 'WEBSITE' 'gesture-control' 'A page you navigate with hand gestures,' 'using the webcam.' 'HTML, JS' 'gesture-control: a page you navigate with hand gestures using the webcam'
 Card 'card-dnd.svg' 'L' 'TOOL' 'dnd-master-qa' 'Something I made to help me' 'run my D&amp;D sessions.' 'TYPESCRIPT' 'dnd-master-qa: a tool to help run D&amp;D sessions'
-Card 'card-stack.svg' 'R' 'STACK' 'What I use' 'Angular, TypeScript, HTML/CSS' 'Flutter, Dart, Supabase, Node, NestJS' 'ALSO USED: REACT, VUE, KOTLIN, GODOT' 'Stack: Angular, TypeScript, HTML/CSS, Flutter, Dart, Supabase, Node, NestJS'
+Card 'card-stack.svg' 'R' 'STACK' 'What I use' 'Angular, React, (sometimes) Vue.' 'Flutter.' 'AI AGENT ENGINEER' 'Stack: Angular, React, (sometimes) Vue, Flutter. AI Agent Engineer'
 
 # ---------- footer ----------
 $h = 200
