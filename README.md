@@ -1,10 +1,10 @@
 <div align="center">
 <img src="./assets/header.svg" alt="Federico Casadei, frontend engineer" width="100%" align="top">
 <a href="https://federicocasadei.dev"><img src="./assets/btn-site.svg" alt="Website" width="25%" align="top"></a><a href="mailto:contact@federicocasadei.dev"><img src="./assets/btn-mail.svg" alt="Email" width="25%" align="top"></a><a href="https://omni.sm"><img src="./assets/btn-omni.svg" alt="omni.sm" width="25%" align="top"></a><a href="https://github.com/fcport?tab=repositories"><img src="./assets/btn-repos.svg" alt="All repositories" width="25%" align="top"></a>
-<img src="./assets/sec-omni.svg" alt="Omni, an app for people who live in San Marino" width="100%" align="top">
+<img src="./assets/sec-omni.svg" alt="Omni, an app for people who live in San Marino. 1,000+ downloads, 400+ users a month" width="100%" align="top">
 <a href="https://omni.sm"><img src="./assets/omni-showcase.svg" alt="Omni, free app for San Marino, iPhone and Android" width="100%" align="top"></a>
 <a href="https://omni.sm"><img src="./assets/btn-omni-site.svg" alt="omni.sm" width="100%" align="top"></a>
-<img src="./assets/sec-tz.svg" alt="Tsundoku Zero, a web app to practise Japanese grammar" width="100%" align="top">
+<img src="./assets/sec-tz.svg" alt="Tsundoku Zero, a web app to practise Japanese grammar. 19 lessons, 372 exercises" width="100%" align="top">
 <a href="https://tsundokuzero.federicocasadei.dev"><img src="./assets/tz-showcase.svg" alt="Tsundoku Zero dashboard" width="100%" align="top"></a>
 <img src="./assets/tz-srs.svg" alt="Tsundoku Zero review schedule: an exercise comes back after 0, 1, 3, 7, 16 or 35 days depending on its level" width="100%" align="top">
 <a href="https://tsundokuzero.federicocasadei.dev"><img src="./assets/btn-tz-live.svg" alt="Try Tsundoku Zero" width="50%" align="top"></a><a href="https://github.com/fcport/tsundoku-zero"><img src="./assets/btn-tz-repo.svg" alt="Tsundoku Zero source code" width="50%" align="top"></a>

@@ -90,9 +90,15 @@ Button 'btn-tz-live.svg' 'TRY IT LIVE &#8599;' 500 $true $false
 Button 'btn-tz-repo.svg' 'SOURCE CODE &#8599;' 500 $false $true
 
 # ---------- section titles ----------
-function Section($name, $tag, $title, $sub, $alt) {
+function Section($name, $tag, $title, $sub, $alt, $stats = @()) {
   $h = 150
-  Save $name ((Open-Svg 1000 $h $alt) + (Stars 1000 $h 18 600) + (Rails 1000 $h $true $true) + @"
+  $n = ''
+  for ($i = 0; $i -lt $stats.Count; $i++) {
+    $cx = 930 - 60 - ($stats.Count - 1 - $i) * 135
+    $n += "<text x='$cx' y='80' font-family='$SANS' font-size='32' font-weight='800' fill='$GOLD' text-anchor='middle'>$($stats[$i][0])</text>"
+    $n += "<text x='$cx' y='102' font-family='$MONO' font-size='12' fill='$MUTED' text-anchor='middle' letter-spacing='1'>$($stats[$i][1])</text>"
+  }
+  Save $name ((Open-Svg 1000 $h $alt) + (Stars 1000 $h 18 600) + (Rails 1000 $h $true $true) + $n + @"
 <line x1="70" y1="50" x2="110" y2="50" stroke="$GOLD" stroke-width="2"/>
 <text x="122" y="55" font-family="$MONO" font-size="14" fill="$GOLD" letter-spacing="3">$tag</text>
 <text x="68" y="100" font-family="$SANS" font-size="36" font-weight="800" fill="$TXT" letter-spacing="1">$title</text>
@@ -100,8 +106,8 @@ function Section($name, $tag, $title, $sub, $alt) {
 </svg>
 "@)
 }
-Section 'sec-omni.svg' '01' 'OMNI' 'An app for people who live in San Marino. Free, on iOS and Android.' 'Omni, an app for people who live in San Marino'
-Section 'sec-tz.svg' '02' "TSUNDOKU ZERO  &#31309;&#12435;&#35501;&#12476;&#12525;" 'A web app to practise Japanese grammar, following the Cure Dolly lessons.' 'Tsundoku Zero, a web app to practise Japanese grammar'
+Section 'sec-omni.svg' '01' 'OMNI' 'An app for people who live in San Marino. Free, on iOS and Android.' 'Omni, an app for people who live in San Marino. 1,000+ downloads, 400+ users a month' @(@('1,000+', 'DOWNLOADS'), @('400+', 'USERS A MONTH'))
+Section 'sec-tz.svg' '02' "TSUNDOKU ZERO  &#31309;&#12435;&#35501;&#12476;&#12525;" 'A web app to practise Japanese grammar, following the Cure Dolly lessons.' 'Tsundoku Zero, a web app to practise Japanese grammar. 19 lessons, 372 exercises' @(@('19', 'LESSONS'), @('372', 'EXERCISES'))
 Section 'sec-other.svg' '03' 'OTHER PROJECTS' 'Smaller stuff, some finished, some not.' 'Other projects'
 
 # ---------- showcase images ----------
