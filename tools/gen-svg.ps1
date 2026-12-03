@@ -89,23 +89,6 @@ Button 'btn-omni-site.svg' 'OMNI.SM &#8599;' 1000 $true $true
 Button 'btn-tz-live.svg' 'TRY IT LIVE &#8599;' 500 $true $false
 Button 'btn-tz-repo.svg' 'SOURCE CODE &#8599;' 500 $false $true
 
-# ---------- stats ----------
-$h = 150
-$tiles = @(
-  @('1,000+', 'downloads', 'Omni'),
-  @('400+', 'monthly users', 'Omni'),
-  @('19', 'lessons', 'Tsundoku Zero'),
-  @('372', 'exercises', 'Tsundoku Zero'))
-$t = ''
-for ($i = 0; $i -lt 4; $i++) {
-  $x = 70 + $i * 220; $cx = $x + 100
-  $t += "<rect x='$x' y='20' width='200' height='110' rx='6' fill='$CARD' stroke='$LINE'/>"
-  $t += "<text x='$cx' y='66' font-family='$SANS' font-size='34' font-weight='800' fill='$GOLD' text-anchor='middle'>$($tiles[$i][0])</text>"
-  $t += "<text x='$cx' y='92' font-family='$SANS' font-size='14' fill='$TXT' text-anchor='middle'>$($tiles[$i][1])</text>"
-  $t += "<text x='$cx' y='114' font-family='$MONO' font-size='12' fill='$MUTED' text-anchor='middle'>$($tiles[$i][2])</text>"
-}
-Save 'stats.svg' ((Open-Svg 1000 $h 'Omni: 1,000+ downloads, 400+ monthly users. Tsundoku Zero: 19 lessons, 372 exercises') + (Rails 1000 $h $true $true) + $t + '</svg>')
-
 # ---------- section titles ----------
 function Section($name, $tag, $title, $sub, $alt) {
   $h = 150
